@@ -5,7 +5,7 @@ Esse projeto demonstra um PROCESSO DE ANÁLISE EXPLORATÓRIA DO **DATA WAREHOUSE
 -----
 ### BI: Análises  e Relatórios (Análise de dados)
 #### Objetivos
-Desenvolver analises baseadas em SQL para entregar  insights detalhados de:
+Desenvolver analises avançadas baseadas em SQL para entregar  insights detalhados de:
 - **Comportamento do cliente**
 - **desempenho de produtos**
 - **Tendências nas vendas**
