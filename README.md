@@ -2,7 +2,8 @@
 
 Bem-vindo a **ANALISE EXPLORATORIA** repositório
 
-Esse projeto demonstra um PROCESSO DE ANÁLISE EXPLORATÓRIA DO **DATA WAREHOUSE**, portfolio com boas práticas de analista
+Esse projeto demonstra um PROCESSO DE ANÁLISE EXPLORATÓRIA DO **DATA WAREHOUSE**
+Este projeto possui analises avançadas, organizando cumprindo os requisitos das boas práticas de analista
 -----
 ### BI: Análises  e Relatórios (Análise de dados)
 #### Objetivos
